@@ -1,4 +1,5 @@
 import { cacheLife } from "next/cache";
+import Image from "next/image";
 import Link from "next/link";
 
 async function getCurrentYear() {
@@ -16,7 +17,17 @@ export const Footer = async () => {
         <div className="max-w-sm">
           <Link href={"/"}>
             <h2 className="text-2xl font-extrabold">
-              🐿️ Chip & Dale Preschool
+              {/* 🐿️ Chip & Dale Preschool */}
+              <span className="flex items-center justify-center gap-4">
+                <Image
+                  src={"/chipndale.png"}
+                  width={"64"}
+                  height={"64"}
+                  alt="Chip & Dale Logo"
+                  className="bg-white rounded-full"
+                />{" "}
+                Chip & Dale Preschool
+              </span>
             </h2>
           </Link>
 
@@ -30,10 +41,12 @@ export const Footer = async () => {
           <h3 className="font-bold">Quick Links</h3>
 
           <div className="mt-4 flex flex-col gap-3 text-sm opacity-70">
-            <Link href="#about">About Us</Link>
-            <Link href="#programmes">Programmes</Link>
-            <Link href="#activities">Activities</Link>
-            <Link href="#contact">Contact</Link>
+            <Link href="/about">About Us</Link>
+            <Link href="/programmes">Programmes</Link>
+            <Link href="/activities">Activities</Link>
+            <Link href="/events">Events</Link>
+            <Link href="/gallery">Gallery</Link>
+            <Link href="/contact">Contact</Link>
           </div>
         </div>
 

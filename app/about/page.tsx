@@ -117,7 +117,7 @@ export default function AboutPage() {
             <div className="absolute -left-5 -top-5 size-24 rounded-full bg-[#F9C74F]/40 blur-2xl" />
             <div className="absolute -bottom-5 -right-5 size-28 rounded-full bg-[#90D5EC]/50 blur-2xl" />
 
-            <div className="relative flex aspect-[5/4] items-center justify-center overflow-hidden rounded-[2rem] border-8 border-white bg-[#E5F2E8] shadow-xl">
+            <div className="relative flex aspect-5/4 items-center justify-center overflow-hidden rounded-4xl border-8 border-white bg-[#E5F2E8] shadow-xl">
               <div className="text-center">
                 <div className="text-8xl">🎨</div>
                 <p className="mt-4 font-heading text-2xl font-bold text-primary">
@@ -147,7 +147,7 @@ export default function AboutPage() {
       {/* Our Story */}
       <section className="px-4 py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
-          <div className="relative flex min-h-[340px] items-center justify-center rounded-[2rem] bg-[#FFF0D5] p-10">
+          <div className="relative flex min-h-85 items-center justify-center rounded-4xl bg-[#FFF0D5] p-10">
             <div className="text-center">
               <div className="text-8xl">🌈</div>
               <h2 className="mt-5 font-heading text-3xl font-bold">
@@ -183,7 +183,7 @@ export default function AboutPage() {
             <p className="mt-4 leading-8 text-muted-foreground">
               Our approach brings together playful activities, foundational
               learning, creativity, and positive interactions to support
-              children's overall development.
+              children&apos;s overall development.
             </p>
           </div>
         </div>
@@ -334,15 +334,15 @@ export default function AboutPage() {
             </h2>
 
             <p className="mt-5 leading-8 text-muted-foreground">
-              We understand that parents are a child's first teachers. That's
-              why we value open communication and a positive partnership with
-              every family.
+              We understand that parents are a child&apos;s first teachers.
+              That&apos;s why we value open communication and a positive
+              partnership with every family.
             </p>
 
             <p className="mt-4 leading-8 text-muted-foreground">
               By sharing observations, celebrating progress, and working
-              together, we aim to make each child's preschool journey a happy
-              and supportive experience.
+              together, we aim to make each child&apos;s preschool journey a
+              happy and supportive experience.
             </p>
 
             <Button className="mt-7 rounded-full px-7">
@@ -353,7 +353,7 @@ export default function AboutPage() {
             </Button>
           </div>
 
-          <div className="flex min-h-[320px] items-center justify-center rounded-[2rem] bg-[#E5F2FA] p-10">
+          <div className="flex min-h-80 items-center justify-center rounded-4xl bg-[#E5F2FA] p-10">
             <div className="text-center">
               <div className="text-8xl">👨‍👩‍👧‍👦</div>
               <h3 className="mt-5 font-heading text-2xl font-bold">
@@ -369,7 +369,7 @@ export default function AboutPage() {
 
       {/* Location and CTA */}
       <section className="px-4 pb-20">
-        <div className="mx-auto max-w-7xl rounded-[2rem] bg-primary px-6 py-14 text-center text-primary-foreground sm:px-12">
+        <div className="mx-auto max-w-7xl rounded-4xl bg-primary px-6 py-14 text-center text-primary-foreground sm:px-12">
           <Smile className="mx-auto mb-5 size-12" />
           <h2 className="font-heading text-3xl font-extrabold sm:text-4xl">
             Come and Discover the Chip & Dale Experience!

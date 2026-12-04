@@ -210,13 +210,13 @@ export default function HomePage() {
           <div className="flex min-h-52 items-center justify-center rounded-4xl bg-accent text-8xl">
             🧸
           </div>
-          <div className="mt-10 flex min-h-52 items-center justify-center rounded-4xl bg-secondary text-8xl">
+          <div className="flex min-h-52 items-center justify-center rounded-4xl bg-secondary text-8xl">
             🎨
           </div>
-          <div className="-mt-10 flex min-h-52 items-center justify-center rounded-4xl bg-muted text-8xl">
+          <div className="flex min-h-52 items-center justify-center rounded-4xl bg-muted text-8xl">
             📖
           </div>
-          <div className="flex min-h-52 items-center justify-center rounded-4xl bg-primary/10 text-8xl">
+          <div className="flex min-h-52 items-center justify-center rounded-4xl bg-accent/70 text-8xl">
             🌱
           </div>
         </div>

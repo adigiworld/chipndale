@@ -12,6 +12,7 @@ import {
   Info,
   Phone,
   CalendarDays,
+  Images,
 } from "lucide-react";
 
 import {
@@ -22,6 +23,7 @@ import {
   SheetTrigger,
   SheetClose,
 } from "@/components/ui/sheet";
+import Image from "next/image";
 
 const navLinks = [
   {
@@ -50,6 +52,11 @@ const navLinks = [
     icon: CalendarDays,
   },
   {
+    name: "Gallery",
+    href: "/gallery",
+    icon: Images,
+  },
+  {
     name: "Contact",
     href: "/contact",
     icon: Phone,
@@ -66,7 +73,13 @@ export const Header = () => {
         {/* LOGO */}
         <Link href="/" className="flex shrink-0 items-center gap-3">
           <div className="flex size-12 items-center justify-center rounded-2xl bg-primary/10 text-3xl">
-            🐿️
+            {/* 🐿️ */}
+            <Image
+              src={"/chipndale.png"}
+              width={"64"}
+              height={"64"}
+              alt="Chip & Dale Logo"
+            />{" "}
           </div>
 
           <div className="leading-tight">
