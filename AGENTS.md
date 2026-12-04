@@ -36,3 +36,49 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Technology Stack
+
+- Next.js App Router
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+
+## Coding Standards
+
+- Use TypeScript strictly.
+- Prefer Server Components.
+- Use Client Components only when necessary.
+- Write reusable components.
+- Follow Next.js conventions.
+- Keep components small and maintainable.
+- Use accessible HTML.
+- Handle errors properly.
+- Avoid unnecessary dependencies.
+
+## UI Standards
+
+- Use shadcn/ui components.
+- Use a neutral color theme.
+- Build responsive layouts.
+- Support mobile, tablet and desktop.
+- Maintain consistent spacing.
+
+## Before Completing a Task
+
+1. Explain the implementation plan.
+2. Inspect existing code.
+3. Make focused changes.
+4. Run relevant checks.
+5. Fix errors.
+6. Summarize modified files.
+7. Explain anything requiring manual configuration.
+
+## Safety
+
+- Never delete important files without permission.
+- Never overwrite existing functionality without checking.
+- Ask before destructive database operations.
+- Never commit secrets or environment files.
+
