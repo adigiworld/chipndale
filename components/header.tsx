@@ -107,7 +107,7 @@ export const Header = () => {
         {/* DESKTOP ADMISSION BUTTON */}
         <div className="hidden lg:block">
           <Button className="rounded-full px-6 shadow-sm">
-            <Link href="/admissions">
+            <Link href="/admissions" className="flex align-middle">
               Apply for Admission
               <ArrowRight className="ml-2 size-4" />
             </Link>
@@ -136,9 +136,7 @@ export const Header = () => {
             >
               <SheetHeader className="border-b border-border pb-6 text-left">
                 <SheetTitle
-                  render={
-                    <Link href="/" className="flex items-center gap-3" />
-                  }
+                  render={<Link href="/" className="flex items-center gap-3" />}
                 >
                   <div className="flex size-12 items-center justify-center rounded-2xl bg-primary/10 text-3xl">
                     🐿️
@@ -188,11 +186,9 @@ export const Header = () => {
               {/* MOBILE ADMISSION BUTTON */}
               <div className="mt-8 border-t border-border pt-6">
                 <SheetClose
-                  render={
-                    <Button className="w-full rounded-full py-6" />
-                  }
+                  render={<Button className="w-full rounded-full py-6" />}
                 >
-                  <Link href="/admissions">
+                  <Link href="/admissions" className="flex align-middle">
                     Apply for Admission
                     <ArrowRight className="ml-2 size-4" />
                   </Link>

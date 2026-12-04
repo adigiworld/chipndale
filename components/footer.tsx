@@ -14,7 +14,11 @@ export const Footer = async () => {
     <footer className="bg-foreground py-12 text-background">
       <div className="container mx-auto flex flex-col justify-between gap-10 px-5 md:flex-row">
         <div className="max-w-sm">
-          <h2 className="text-2xl font-extrabold">🐿️ Chip & Dale Preschool</h2>
+          <Link href={"/"}>
+            <h2 className="text-2xl font-extrabold">
+              🐿️ Chip & Dale Preschool
+            </h2>
+          </Link>
 
           <p className="mt-4 text-sm leading-7 opacity-70">
             Little Steps, Big Dreams! Creating happy learning experiences for
@@ -37,7 +41,9 @@ export const Footer = async () => {
           <h3 className="font-bold">Visit Us</h3>
 
           <p className="mt-4 text-sm leading-7 opacity-70">
-            Okhla, Batla House,
+            F-12/8 - A, Jogabai Ext,
+            <br />
+            Jamia Nagar, Okhla,
             <br />
             New Delhi, India
           </p>

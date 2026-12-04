@@ -43,7 +43,7 @@ type Activity = {
 const programmes: Programme[] = [
   {
     title: "Play Group",
-    age: "1.5 – 2.5 Years",
+    age: "1.5 - 2.5 Years",
     description:
       "A joyful introduction to learning through play, music and exploration.",
     icon: Baby,
@@ -51,7 +51,7 @@ const programmes: Programme[] = [
   },
   {
     title: "Nursery",
-    age: "2.5 – 3.5 Years",
+    age: "2.5 - 3.5 Years",
     description:
       "Developing language, creativity and social skills through activities.",
     icon: Palette,
@@ -127,8 +127,6 @@ function SectionHeading({ badge, title, description }: SectionHeadingProps) {
 export default function HomePage() {
   return (
     <main className="min-h-screen overflow-hidden bg-background text-foreground">
-      {/* NAVBAR */}
-
       {/* HERO */}
       <section className="container mx-auto grid items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:py-28">
         <div>
@@ -149,7 +147,7 @@ export default function HomePage() {
 
           <div className="mt-9 flex flex-wrap gap-4">
             <Button size="lg" className="rounded-full px-7">
-              <Link href="/admissions">
+              <Link href="/admissions" className="flex align-middle">
                 Enquire for Admission
                 <ArrowRight className="ml-2 size-5" />
               </Link>
@@ -247,7 +245,7 @@ export default function HomePage() {
           </p>
 
           <Button className="mt-8 rounded-full">
-            <Link href="/about">
+            <Link href="/about" className="flex align-middle">
               Discover More
               <ArrowRight className="ml-2 size-4" />
             </Link>
@@ -395,7 +393,7 @@ export default function HomePage() {
             variant="secondary"
             className="mt-9 rounded-full px-8"
           >
-            <Link href="/admissions">
+            <Link href="/admissions" className="flex align-middle">
               Enquire Now
               <ArrowRight className="ml-2 size-5" />
             </Link>
@@ -461,7 +459,7 @@ export default function HomePage() {
               </p>
 
               <Button className="mt-8 w-full rounded-full py-6">
-                <Link href="/admissions">
+                <Link href="/admissions" className="flex align-middle">
                   Submit Admission Enquiry
                   <ArrowRight className="ml-2 size-4" />
                 </Link>
